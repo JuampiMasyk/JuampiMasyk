@@ -14,6 +14,7 @@ Based in Buenos Aires, Argentina. English C1, Spanish native.
 
 | Project | What it is | Stack |
 |---|---|---|
+| [finance-rag](https://github.com/JuampiMasyk/finance-rag) | RAG service over financial documents with hybrid retrieval, reranking, cited answers and an eval suite of 62 golden questions | Python, FastAPI, SQLite, pytest, Docker, GitHub Actions |
 | [ledger-mcp](https://github.com/JuampiMasyk/ledger-mcp) | MCP server that lets LLM agents query and reconcile an accounts payable ledger | Python, MCP, SQL, pytest, GitHub Actions |
 | [Portfolio site](https://juampimasyk.github.io) | Personal site with background and projects | HTML, CSS |
 
