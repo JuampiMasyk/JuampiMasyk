@@ -1,16 +1,32 @@
-## Hi there 👋
+# Juan Pablo Masyk
 
-<!--
-**JuampiMasyk/JuampiMasyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Engineer focused on LLM evaluation, agents and MCP. Python, Java and SQL, with a finance domain background.
 
-Here are some ideas to get you started:
+Based in Buenos Aires, Argentina. English C1, Spanish native.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- **Evaluate AI generated code.** At Outlier (Scale AI) I review code written by LLMs in Java, Python, SQL and TypeScript, design tasks for AI agents and write the error analysis. I am also a reviewer for other contributors.
+- **Build tools for agents.** I write MCP servers and backend services that let LLM agents work with real business data, with tests and CI from the first commit.
+- **Fix data problems.** At Fullh4rd I restructured a legacy database on my own and optimized slow SQL queries for an e-commerce site.
+
+## Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [ledger-mcp](https://github.com/JuampiMasyk/ledger-mcp) | MCP server that lets LLM agents query and reconcile an accounts payable ledger | Python, MCP, SQL, pytest, GitHub Actions |
+| [Portfolio site](https://juampimasyk.github.io) | Personal site with background and projects | HTML, CSS |
+
+## Skills
+
+**Languages:** Python, Java, SQL, JavaScript, TypeScript, Kotlin
+
+**AI:** LLM evaluation, prompt design, agents, MCP, RAG, Claude Code
+
+**Backend:** FastAPI, Spring Boot, REST APIs, SQLite, Firestore
+
+**Quality:** pytest, JUnit, CI with GitHub Actions, Docker
+
+## Contact
+
+- LinkedIn: [juan-pablo-masyk](https://www.linkedin.com/in/juan-pablo-masyk-202136397)
